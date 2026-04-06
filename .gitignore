@@ -1,0 +1,6 @@
+# Ignorer le fichier de configuration réel
+config.php
+
+# Ignorer les fichiers systèmes (Windows/Mac)
+.DS_Store
+Thumbs.db
